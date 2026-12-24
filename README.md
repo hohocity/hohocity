@@ -4,6 +4,8 @@
 
 **The Christmas town that runs on trades.**
 
+[![tests](https://github.com/hohocity/hohocity/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/hohocity/hohocity/actions/workflows/test.yml)
+
 <p align="center">
   <a href="https://hohocity.xyz"><b>Enter Ho Ho City at hohocity.xyz</b></a> &nbsp;·&nbsp;
   <a href="https://hohocity.xyz/?trade"><b>SACK Exchange</b></a> &nbsp;·&nbsp;
@@ -190,7 +192,7 @@ NP_DIR=./np-data NP_PORT=8796 node server/feed.mjs
 
 Useful URL parameters: `?play` skips the title, `?trade` opens the SACK Exchange, `?sack` opens the $SACK dashboard, `?verdict` opens Santa's verdict, `?watch` starts Watch mode, `?tx=0x...` opens a receipt, `?q=low` or `?q=4k` pins graphics quality, and `?time=0.81` pins the town clock to evening (0 is midnight, 0.5 is noon).
 
-`npm test` runs the type checker, validates every shipped asset, checks scene rules, tests pedestrian routes (12 loops against 219 obstacles), exercises the Exchange router, split orders, atomic submission and settlement verification, compiles the Solidity and compares the initcode byte for byte, and runs the feed server against a synthetic database. Fork and browser checks are listed in [contracts/README.md](contracts/README.md).
+`npm test` runs the type checker, validates every shipped asset, checks scene rules, tests pedestrian routes (12 loops against 219 obstacles), exercises the Exchange router, split orders, atomic submission and settlement verification, compiles the Solidity and compares the initcode byte for byte, and runs the feed server against a synthetic database. The same checks run on every push in GitHub Actions (`.github/workflows/test.yml`), followed by `npm run build`. Fork and browser checks are listed in [contracts/README.md](contracts/README.md).
 
 ## Deploy
 
