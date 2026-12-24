@@ -1,0 +1,86 @@
+{
+  "santa": {
+    "Walk_Loop": 0.85,
+    "Walk_Formal_Loop": 0.85,
+    "Walk_Carry_Loop": 0.55,
+    "Jog_Fwd_Loop": 5.07,
+    "Sprint_Loop": 7.3
+  },
+  "elf": {
+    "Walk_Loop": 0.83,
+    "Walk_Formal_Loop": 0.83,
+    "Walk_Carry_Loop": 0.55,
+    "Jog_Fwd_Loop": 4.89,
+    "Sprint_Loop": 6.99
+  },
+  "elf2": {
+    "Walk_Loop": 0.65,
+    "Walk_Formal_Loop": 0.65,
+    "Walk_Carry_Loop": 0.43,
+    "Jog_Fwd_Loop": 3.95,
+    "Sprint_Loop": 5.61
+  },
+  "man": {
+    "Walk_Loop": 0.92,
+    "Walk_Formal_Loop": 0.92,
+    "Walk_Carry_Loop": 0.61,
+    "Jog_Fwd_Loop": 5.42,
+    "Sprint_Loop": 7.7
+  },
+  "man2": {
+    "Walk_Loop": 0.83,
+    "Walk_Formal_Loop": 0.83,
+    "Walk_Carry_Loop": 0.55,
+    "Jog_Fwd_Loop": 4.97,
+    "Sprint_Loop": 7.1
+  },
+  "woman": {
+    "Walk_Loop": 0.89,
+    "Walk_Formal_Loop": 0.88,
+    "Walk_Carry_Loop": 0.59,
+    "Jog_Fwd_Loop": 5.2,
+    "Sprint_Loop": 7.52
+  },
+  "woman2": {
+    "Walk_Loop": 0.76,
+    "Walk_Formal_Loop": 0.76,
+    "Walk_Carry_Loop": 0.5,
+    "Jog_Fwd_Loop": 4.56,
+    "Sprint_Loop": 6.59
+  },
+  "kid": {
+    "Walk_Loop": 0.58,
+    "Walk_Formal_Loop": 0.59,
+    "Walk_Carry_Loop": 0.39,
+    "Jog_Fwd_Loop": 3.45,
+    "Sprint_Loop": 3.73
+  },
+  "krampus": {
+    "Walk_Loop": 0.92,
+    "Walk_Formal_Loop": 0.92,
+    "Walk_Carry_Loop": 0.61,
+    "Jog_Fwd_Loop": 5.43,
+    "Sprint_Loop": 7.83
+  },
+  "warden": {
+    "Walk_Loop": 0.94,
+    "Walk_Formal_Loop": 0.95,
+    "Walk_Carry_Loop": 0.62,
+    "Jog_Fwd_Loop": 5.5,
+    "Sprint_Loop": 7.85
+  },
+  "tailor": {
+    "Walk_Loop": 0.88,
+    "Walk_Formal_Loop": 0.88,
+    "Walk_Carry_Loop": 0.58,
+    "Jog_Fwd_Loop": 5.19,
+    "Sprint_Loop": 7.44
+  },
+  "guide": {
+    "Walk_Loop": 0.9,
+    "Walk_Formal_Loop": 0.9,
+    "Walk_Carry_Loop": 0.59,
+    "Jog_Fwd_Loop": 5.39,
+    "Sprint_Loop": 7.75
+  }
+}

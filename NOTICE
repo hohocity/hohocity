@@ -1,0 +1,12 @@
+# Third-party assets and notices
+
+The MIT licence in [LICENSE](LICENSE) covers the source code of Ho Ho City. The following assets and marks are not covered by it:
+
+- The Ho Ho City name, wordmark, banner, SACK logo, SACK illustrations, in-game artwork, voices, music and films belong to the Ho Ho City project.
+- The Montra name, logo, brand assets, token names, token logos, token descriptions, public data and API belong to Montra and their owners.
+- Fonts in `public/fonts`: Instrument Serif, Inter and JetBrains Mono, under the SIL Open Font License. Licence files are in `public/fonts`. Archivo, used in brand artwork under the SIL Open Font License.
+- Charts: TradingView Lightweight Charts, Apache License 2.0. The licence text is in `public/lightweight-charts-LICENSE.txt`.
+- 3D assets: Quaternius (Universal Base Characters, Modular Character Outfits, Universal Animation Library 1 and 2, Medieval Village MegaKit, Stylized Nature MegaKit), Grab3D character models, and Poly Haven textures, HDRIs and models. All are CC0; Poly Haven credits are in `public/ph/CREDITS.txt`.
+- Draco glTF decoder files in `public/draco` are from the Draco project (Apache License 2.0).
+- The films "The Last Delivery" and "HO HO HOLD" are original promotional assets for this project. Their score uses synthesized layers and VSCO 2 Community Edition (CC0) recordings; narration uses Kokoro voice synthesis.
+- npm dependencies are used under their own licences through `package.json`.

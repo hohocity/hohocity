@@ -1,0 +1,77 @@
+import {chromium} from 'playwright-core';
+import {createServer} from 'vite';
+import assert from 'node:assert/strict';
+const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,args:['--use-angle=d3d11','--enable-gpu','--force_high_performance_gpu']});
+const server=await createServer({server:{host:'127.0.0.1',port:5236,hmr:false,watch:null},logLevel:"error"});
+try{
+ await server.listen();
+ const page=await browser.newPage({viewport:{width:1480,height:1000},deviceScaleFactor:1.65});
+ await page.route("**/*",r=>{
+   const u=new URL(r.request().url());
+   if(u.hostname==="127.0.0.1"||u.hostname==="rpc.montramarkets.xyz"&&r.request().method()==="POST"&&!r.request().postData().includes("eth_send")||
+     r.request().method()==="GET"&&(u.hostname==="api.montramarkets.xyz"||u.hostname==="hohocity.xyz"&&/^\/api\/(np\/state|img)/.test(u.pathname))||r.request().method()==="OPTIONS")return r.continue();
+   return r.abort();
+ });
+ page.on("pageerror",e=>{console.error(e);process.exitCode=1});
+ await page.goto(server.resolvedUrls.local[0]+"?play&time=.81",{waitUntil:"domcontentloaded"});
+ await page.waitForFunction(()=>window.__tp&&!document.querySelector(".loader"),null,{timeout:90000});
+ await page.keyboard.press("b");
+ const btn=text=>page.getByRole("button",{name:text,exact:true});
+ const snap=async n=>{await page.waitForTimeout(650);await page.locator(".shop-card").screenshot({path:"production/qa/market-"+n+".png"})};
+ await page.waitForSelector(".candle[data-ready=true] canvas",{timeout:26000});await snap("sack");
+ await btn("Direct pool").click({timeout:15000});
+ assert.equal(await page.getByLabel("HYPE amount").inputValue(),"");
+ await btn("0.0001").click();
+ await page.locator(".chart-tools strong").filter({hasText:"SACK / HYPE"}).waitFor();
+ await page.waitForSelector(".candle[data-ready=true] canvas",{timeout:26000});await snap("pool");
+ await btn("Via basket").click();
+ assert.equal(await page.getByLabel("HYPE amount").inputValue(),"");
+ await btn("0.1").click();
+ await page.getByLabel("Search markets").fill("UNSEEN");
+ await page.locator(".listing button+button").filter({hasText:"UNSEEN"}).first().click({timeout:18000});
+ await page.locator('.pair').filter({hasText:"UNSEEN"}).waitFor();
+ await btn("Composites").click();
+ await page.locator(".listing button+button").filter({hasText:"MEGACAP"}).first().click({timeout:18000});
+ await page.waitForSelector(".candle[data-ready=true] canvas",{timeout:26000});
+ await btn("Via basket").click();
+ await snap("composite");
+ await page.setViewportSize({width:390,height:844});
+ await snap("phone");assert.ok(await page.locator(".shop-card").evaluate(c=>c.scrollWidth<=c.clientWidth+2));
+ await btn("Trade").click();await snap("trade");
+ await btn("Chart").click();await snap("chart");
+ await page.setViewportSize({width:844,height:390});
+ await btn("Chart").click();await snap("wide");
+ assert.ok(await page.locator(".shop-card").evaluate(c=>c.scrollWidth<=c.clientWidth+2));
+ await page.setViewportSize({width:1480,height:1000});
+ await btn("SACK six").click();
+ await page.locator('.shop-book ul button').filter({hasText:"BLOB"}).click();
+ await page.waitForSelector(".candle[data-ready=true] canvas",{timeout:25000});await snap("token");
+ assert.equal(await btn("Custom %").count(),0);
+ await btn("Create composite").click();
+ await page.locator(".catalog-results .coin-icon img").first().waitFor();
+ await page.waitForFunction(()=>[...document.querySelectorAll(".catalog-results img")].some(i=>i.naturalWidth>0));
+ assert.ok((await page.locator(".asset-cap").first().innerText()).includes("$"));
+ await snap("trending");await btn("Pick tokens").click();
+ await page.getByLabel("Ticker suffix").fill("NOEL");
+ const search=page.getByLabel("Search Montra assets");
+ for(const [s,id] of [["YTR","0x5ebd8efb0ff0387702365ec0baccda20621f54eb"],["BLOB","0x547a2a9c5af6e4372ead794e80eaf3f42dbbaaac"]]){
+  await search.fill(s);
+  const match=page.locator(".catalog-results button").filter({hasText:id});
+  await match.waitFor({timeout:12000});if(s==="BLOB")await snap("search");await match.click();await btn("Remove "+s).waitFor({timeout:15000});
+ }
+ await page.getByLabel("YTR percent").fill("45");
+ assert.ok(await btn("Connect wallet").isDisabled());
+ await page.getByLabel("BLOB percent").fill("55");
+ assert.ok(await btn("Connect wallet").isEnabled());await snap("create");
+ await search.fill("BLOB");
+ await page.locator(".catalog-results button").filter({hasText:"Added"}).waitFor({timeout:11000});
+ assert.ok(await page.locator(".catalog-results button").filter({hasText:"Added"}).isDisabled());await search.fill("");
+ await page.getByText("Use held assets",{exact:false}).click();
+ assert.ok(await btn("Connect wallet").isDisabled());
+ await page.getByLabel("YTR held units").fill("23");await page.getByLabel("BLOB held units").fill("51");
+ assert.ok(await btn("Connect wallet").isEnabled());
+ await page.setViewportSize({width:390,height:844});await snap("mobile");
+ assert.ok(await page.locator(".shop-card").evaluate(c=>c.scrollWidth<=c.clientWidth+2));
+ await btn("Remove BLOB").click();assert.ok(await btn("Choose 1 more token").isDisabled());
+ console.log("PASS live charts, symbol and contract search, duplicate prevention, weight validation, manual quantities, narrow layout");
+}finally{await browser.close();await server.close()}

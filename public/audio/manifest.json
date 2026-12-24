@@ -1,0 +1,144 @@
+{
+  "lines": {
+    "welcome": [
+      "santa_01.mp3",
+      "santa_02.mp3"
+    ],
+    "buy.1": [
+      "santa_03.mp3",
+      "santa_04.mp3"
+    ],
+    "buy.2": [
+      "santa_05.mp3"
+    ],
+    "buy.3": [
+      "santa_06.mp3",
+      "santa_07.mp3"
+    ],
+    "pool_buy": [
+      "santa_04.mp3"
+    ],
+    "burn": [
+      "santa_08.mp3",
+      "santa_09.mp3",
+      "elf_05.mp3"
+    ],
+    "buyback": [
+      "santa_10.mp3"
+    ],
+    "harvest": [
+      "santa_11.mp3"
+    ],
+    "mint": [
+      "santa_12.mp3"
+    ],
+    "holder": [
+      "santa_13.mp3"
+    ],
+    "create": [
+      "santa_14.mp3"
+    ],
+    "reward": [
+      "elf_02.mp3"
+    ],
+    "harvest_leg": [
+      "elf_06.mp3"
+    ],
+    "redeem": [
+      "elf_03.mp3"
+    ],
+    "arb": [
+      "elf_04.mp3"
+    ],
+    "laugh": [
+      "santa_laugh.mp3"
+    ]
+  },
+  "chars": {
+    "0": "piece_02.mp3",
+    "1": "piece_03.mp3",
+    "2": "piece_04.mp3",
+    "3": "piece_05.mp3",
+    "4": "piece_06.mp3",
+    "5": "piece_07.mp3",
+    "6": "piece_08.mp3",
+    "7": "piece_09.mp3",
+    "8": "piece_10.mp3",
+    "9": "piece_11.mp3"
+  },
+  "words": {
+    "thousand": "piece_18.mp3",
+    "million": "piece_19.mp3",
+    "dollars": "piece_20.mp3",
+    "point": "piece_21.mp3",
+    "MONTRA": "piece_22.mp3",
+    "BLOB": "piece_23.mp3",
+    "CHAMELEON": "piece_24.mp3",
+    "Troy": "piece_25.mp3",
+    "LEASH": "piece_26.mp3",
+    "EACCAT": "piece_27.mp3",
+    "IMG": "piece_28.mp3",
+    "AGI": "piece_29.mp3",
+    "HYPEPE": "piece_30.mp3",
+    "ETHEL": "piece_31.mp3",
+    "SHOKU": "piece_32.mp3",
+    "EGG": "piece_33.mp3",
+    "KORILA": "piece_34.mp3"
+  },
+  "sfx": {
+    "sleigh": [
+      "sfx_sleigh.mp3"
+    ],
+    "drop": [
+      "sfx_drop.mp3"
+    ],
+    "unwrap": [
+      "sfx_unwrap.mp3"
+    ],
+    "bell": [
+      "sfx_bell.mp3"
+    ],
+    "furnace": [
+      "sfx_furnace.mp3"
+    ],
+    "throw": [
+      "sfx_throw.mp3"
+    ],
+    "splat": [
+      "sfx_splat.mp3"
+    ],
+    "land": [
+      "sfx_land.mp3"
+    ],
+    "factory": [
+      "sfx_factory.mp3"
+    ],
+    "open_voice": [
+      "santa_15.mp3"
+    ],
+    "chased_voice": [
+      "santa_16.mp3"
+    ],
+    "gift_incoming": [
+      "elf_07.mp3"
+    ],
+    "krampus_hit": [
+      "krampus_06.mp3",
+      "krampus_07.mp3"
+    ],
+    "krampus_flee": [
+      "krampus_04.mp3"
+    ]
+  },
+  "stings": {
+    "whale": [
+      "sting_whale.mp3"
+    ],
+    "any": [
+      "sting_whale.mp3"
+    ]
+  },
+  "ambience": "amb_town.mp3",
+  "credits": "Voices: ElevenLabs (Jacob L. Merry Santa, Minty the Holiday Elf, Lord Nyx). SFX: ElevenLabs Sound Effects. Generated for HO HO HOLD under the account holder’s ElevenLabs Starter licence. Music: Winter Village Waltz, ElevenLabs Music (commercial licence on the account holder’s plan).",
+  "bgm": "bgm_town.mp3"
+}

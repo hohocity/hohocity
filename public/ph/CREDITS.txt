@@ -1,0 +1,39 @@
+All assets in this folder are CC0 from Poly Haven (https://polyhaven.com).
+{
+ "TEX": {
+  "snow": "snow_02",
+  "cobble": "cobblestone_floor_04",
+  "brick": "red_brick",
+  "terrace": "old_sandstone_02",
+  "plaster": "white_plaster_02",
+  "planks": "weathered_planks",
+  "roof": "roof_slates_02",
+  "stone": "rustic_stone_wall_02",
+  "bark": "bark_brown_02",
+  "rock": "rock_face_03",
+  "wood": "fine_grained_wood",
+  "leather": "leather_red_02",
+  "metal": "metal_plate"
+ },
+ "HDRI": [
+  "blaubeuren_church_square",
+  "birchwood"
+ ],
+ "MODELS": [
+  "pine_tree_01",
+  "fir_tree_01",
+  "fir_sapling_medium",
+  "street_lamp_01",
+  "wooden_barrels_01",
+  "wooden_crate_01",
+  "painted_wooden_bench",
+  "wooden_lantern_01",
+  "stone_fire_pit",
+  "barrel_stove",
+  "tree_stump_01",
+  "boulder_01",
+  "wooden_bucket_01",
+  "wine_barrel_01",
+  "wooden_ladder"
+ ]
+}

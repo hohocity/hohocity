@@ -1,0 +1,6 @@
+{
+  // Ho Ho City: static site build + /api/img (logo proxy). The live site at hohocity.xyz serves /api/np/* from server/feed.mjs.
+  "name": "hohocity",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-11-01"
+}

@@ -1,0 +1,11 @@
+import {NodeIO} from '@gltf-transform/core';
+import {ALL_EXTENSIONS} from '@gltf-transform/extensions';
+import {textureCompress,meshopt,dedup} from '@gltf-transform/functions';
+import {MeshoptEncoder} from 'meshoptimizer';
+import sharp from 'sharp';
+await MeshoptEncoder.ready;
+const io=new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({'meshopt.encoder':MeshoptEncoder});
+const doc=await io.read('blender/market/sack.glb');
+await doc.transform(dedup(),textureCompress({encoder:sharp,targetFormat:'webp',quality:85,resize:[1024,1024]}),meshopt({encoder:MeshoptEncoder,level:'medium'}));
+await io.write('public/game/velvet-sack.glb',doc);
+await sharp('blender/market/sack.png').webp({quality:91}).toFile('public/game/sack.webp');

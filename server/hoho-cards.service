@@ -1,0 +1,17 @@
+[Unit]
+Description=Ho Ho City verdict renderer
+After=network-online.target
+[Service]
+WorkingDirectory=/opt/hoho-card-v1
+DynamicUser=yes
+StateDirectory=hoho-cards
+Environment=HOME=/var/lib/hoho-cards
+ExecStart=/usr/bin/node cards.mjs
+Restart=on-failure
+MemoryMax=384M
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+[Install]
+WantedBy=multi-user.target
