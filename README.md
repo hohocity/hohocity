@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/brand/x-banner.png" alt="Ho Ho City: the Christmas town that runs on trades" width="100%"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/brand/x-banner.png" alt="Ho Ho City: the Christmas town that runs on trades" width="100%"></p>
 
 # Ho Ho City
 
@@ -12,7 +12,7 @@
 
 [Live site](https://hohocity.xyz/) &nbsp;·&nbsp; [SACK Exchange](https://hohocity.xyz/?trade) &nbsp;·&nbsp; [$SACK dashboard](https://hohocity.xyz/?sack) &nbsp;·&nbsp; [Source](https://github.com/hohocity/hohocity) &nbsp;·&nbsp; [Montra Composites Competition entry](#montra-composites-competition)
 
-![Ho Ho City](docs/screens/01-town.jpg)
+![Ho Ho City](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/01-town.jpg)
 
 ## What it is
 
@@ -46,7 +46,7 @@ Ho Ho City is an entry for the **Montra Composites Competition** (December 2026)
 
 ## The town
 
-![Ho Ho City square](docs/screens/02-square.jpg)
+![Ho Ho City square](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/02-square.jpg)
 
 - **Play or Watch.** Pick a character and walk, jog, sprint, jump, look around and throw snowballs. Or press Watch and the town's director flies to every live event with title cards and voice callouts; between events it tours the landmarks with live numbers.
 - **Real events, real scenes.** Buys from $10 send Santa's sleigh from the Sleigh Port to drop a present at the buyer's house on Holder Hill. Burns light the Furnace and an elf pushes a coal cart down the rails. Mints run the Toy Factory conveyor and roll out a gift. Redeems burst a present open in the square. Harvests ring the bell and presents fall under the tree. Rewards rain gifts. Arbitrage sends a sneaky elf up the brass scale. MONTRA buybacks get Santa shovelling coal. Sells from $250 wake Krampus, who steals from the pile until three snowballs chase him off. The biggest buy of the day brings fireworks and a banner.
@@ -60,11 +60,11 @@ Ho Ho City is an entry for the **Montra Composites Competition** (December 2026)
 
 | SACK tab | Token tab |
 | --- | --- |
-| ![SACK Exchange, SACK tab](docs/screens/04-exchange-sack.jpg) | ![SACK Exchange, token tab](docs/screens/05-exchange-token.jpg) |
+| ![SACK Exchange, SACK tab](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/04-exchange-sack.jpg) | ![SACK Exchange, token tab](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/05-exchange-token.jpg) |
 
 | Create composite | On a phone |
 | --- | --- |
-| ![Create a composite](docs/screens/06-create-composite.jpg) | <img src="docs/screens/09-phone.jpg" width="250" alt="SACK Exchange on a phone"> |
+| ![Create a composite](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/06-create-composite.jpg) | <img src="https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/09-phone.jpg" width="250" alt="SACK Exchange on a phone"> |
 
 Open it with **B** in town, **E** at a Market Lane stall, or at [hohocity.xyz/?trade](https://hohocity.xyz/?trade).
 
@@ -113,7 +113,7 @@ No staking, no claiming: just hold $SACK in your wallet. Payouts under 0.0005 ba
 
 | $SACK dashboard | Santa's verdict |
 | --- | --- |
-| ![SACK dashboard](docs/screens/07-sack-dashboard.jpg) | ![Santa's verdict](docs/screens/08-verdict.jpg) |
+| ![SACK dashboard](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/07-sack-dashboard.jpg) | ![Santa's verdict](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/08-verdict.jpg) |
 
 - **$SACK dashboard** (`/?sack`): live token price, market cap, volume, holders, creator fee and claimable fees, the buyback policy, total $SACK burned, baskets sent to holders, the vault's on-chain transaction ledger and the holders list.
 - **Santa's verdict** (`/?verdict`): enter any public wallet address. Hold $SACK or any of the six basket tokens and you land on the Nice List; an empty basket lands on the Naughty List. It is just for fun. Save the card or post it to X: publishing stores a public 1200x630 card snapshot and opens a ready-to-send X post.
@@ -122,13 +122,13 @@ No staking, no claiming: just hold $SACK in your wallet. Payouts under 0.0005 ba
 
 | Live in the square | The toy factory packs a sack |
 | --- | --- |
-| ![Live events in the square](docs/screens/03-live-square.jpg) | ![The toy factory packs a sack](docs/screens/10-factory.jpg) |
+| ![Live events in the square](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/03-live-square.jpg) | ![The toy factory packs a sack](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/10-factory.jpg) |
 
 ## Films
 
-![The Last Delivery poster](docs/screens/film-poster.jpg)
+![The Last Delivery poster](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/film-poster.jpg)
 
-<p align="center"><img src="docs/screens/film-preview.gif" width="480" alt="The Last Delivery preview"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/film-preview.gif" width="480" alt="The Last Delivery preview"></p>
 
 <p align="center"><a href="https://github.com/hohocity/hohocity/releases/download/v1.0.0/ho-ho-city-the-last-delivery-720p.mp4"><b>Watch The Last Delivery, 2 minutes 17 seconds, MP4 (67 MB)</b></a></p>
 
@@ -284,7 +284,7 @@ Read the full note in [docs/DATA.md](docs/DATA.md).
 The code is MIT licensed. The Ho Ho City brand, artwork, films and third-party assets are not; see [NOTICE](NOTICE).
 
 <p align="center">
-  <img src="docs/brand/avatar.png" width="72" height="72" alt="Ho Ho City">
+  <img src="https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/brand/avatar.png" width="72" height="72" alt="Ho Ho City">
 </p>
 
 <p align="center">
