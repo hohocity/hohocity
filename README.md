@@ -221,6 +221,8 @@ Live addresses, build and fork-test instructions, security properties and limits
 ## Project structure
 
 ```
+.github/
+  workflows/test.yml       GitHub Actions: install, test and build every push
 index.html                 page shell and social meta
 src/
   main.tsx                 boot: dashboard, verdict, receipt or the city
