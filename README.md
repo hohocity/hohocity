@@ -115,7 +115,7 @@ No staking, no claiming: just hold $SACK in your wallet. Payouts under 0.0005 ba
 | --- | --- |
 | ![SACK dashboard](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/07-sack-dashboard.jpg) | ![Santa's verdict](https://cdn.jsdelivr.net/gh/hohocity/hohocity@5e3584de11608b8a6ff07e8407aca642f5a17001/docs/screens/08-verdict.jpg) |
 
-- **$SACK dashboard** (`/?sack`): live token price, market cap, volume, holders, creator fee and claimable fees, the buyback policy, total $SACK burned, baskets sent to holders, the vault's on-chain transaction ledger and the holders list.
+- **$SACK dashboard** (`/?sack`): live token price, market cap, volume, holders, creator fee and claimable fees, the buyback policy, total $SACK burned, baskets sent to holders, the vault's on-chain transaction ledger and how payouts work.
 - **Santa's verdict** (`/?verdict`): enter any public wallet address. Hold $SACK or any of the six basket tokens and you land on the Nice List; an empty basket lands on the Naughty List. It is just for fun. Save the card or post it to X: publishing stores a public 1200x630 card snapshot and opens a ready-to-send X post.
 
 ## More scenes
